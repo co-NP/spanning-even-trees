@@ -18,6 +18,11 @@ the admissible coloring, S smaller), so a wrong move would be caught.
          active in another component.  T - u u' + x b, with x white and u black.
   Z(i):  x black active leaf on a white u (index > i) whose other T-neighbors are all
          adjacent to x, one of them in V_i.  Move them to x; u becomes a black leaf on x.
+  PF(i): path flip, generalizes P: an edge a a' (a white, degree 2, j(a a') > i) whose side
+         containing a is a bare path ending in a leaf z of T; T - a a' + z b with b black,
+         j(zb) <= i, and the colors on the path swapped.
+  Z2(i): center swap at a black active x that need not be a leaf: as Z, and every other
+         T-neighbor u_s of x (degree >= 3) is replaced by a black active b_s on its side.
 
 Usage: python3 moves.py N   (prints the residue: trees with >= 3 components at some step
                              to which no move applies)
