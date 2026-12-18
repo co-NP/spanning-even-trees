@@ -1,0 +1,1 @@
+14 20000 {'no': 4113, 'h3wrong': 7, 'h4wrong': 0} time 74s
