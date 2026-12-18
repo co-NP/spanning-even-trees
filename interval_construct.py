@@ -7,7 +7,7 @@ private vertices of black spine vertices, all other vertices as black leaves on 
 Part of the code for the paper "Spanning even trees in chordal and interval
 graphs" by Shahid Hussain (IBA Karachi), https://github.com/co-NP/spanning-even-trees.
 
-Paper: Section 5.2, Theorem 11 (construction for minimum degree at least 2).
+Paper: Section 5.2, Lemma 11 and Theorem 12 (construction for minimum degree at least 2).
 
 Usage: python3 interval_construct.py SEED TRIALS
 """
@@ -56,7 +56,7 @@ def star_forest(H):
 
 
 def construct(G, I):
-    """Theorem 11: return (tree, coloring) for G with model I and minimum degree >= 2."""
+    """Theorem 12: return (tree, coloring) for G with model I and minimum degree >= 2."""
     n = G.number_of_nodes()
     r = {v: I[v][1] for v in G}
     p = [min(G, key=lambda v: r[v])]

@@ -42,8 +42,8 @@ Every script starts with a docstring that names the part of the paper it support
 | Section 4, the four FC failures with 11 vertices | `h3_scan_all.py`; results in `h3_chordal_11_all.json` |
 | Section 4, random chordal graphs | `random_test.py` |
 | Section 5.1, forced-edge test, Conjecture 3 | `interval_scan.py`, `interval_variants.py`, `forced_edges.py`, `random_interval.py` |
-| Section 5.2, Theorem 11 | `interval_construct.py` |
-| Section 5.3, exact sweep, Conjecture 4, Lemma 14 | `sweep_dp.py`, `sweep_exh.py`, `sweep_caps.py`, `sweep_big.py`, `sweep_adv.py`, `tie_test.py`, `potential.py` |
+| Section 5.2, Lemma 11 and Theorem 12 | `interval_construct.py` |
+| Section 5.3, exact sweep, Conjecture 4, Lemmas 14 and 15 | `sweep_dp.py`, `sweep_exh.py`, `sweep_caps.py`, `sweep_big.py`, `sweep_adv.py`, `tie_test.py`, `potential.py` |
 | Section 7, growth argument | `chordal_growth/` (see `chordal_growth/README.md`) |
 | Section 8.1, toward Conjecture 3 | `catalog.py`, `catalog2.py`, `reductions.py`, `removable.py`, `twin_red.py`, `annotated*.py`, `ann_reduce.py`, `realize.py`, `rado_local.py`, `witness_props*.py`, `lobster_test.py`, `spine_*.py`, `sweep_tree.py` |
 | Section 8.2, toward Conjecture 4 | `local_min.py`, `local_min_k.py`, `star_case.py`, `greedy_harness.py`, `greedy_try.py`, `fixed_col.py`, `lex_col.py` |
@@ -55,7 +55,7 @@ Examples:
 ```
 python3 h3_scan_all.py 11 0 12          # part 0 of 12 of the scan of chordal graphs with 11 vertices
 python3 h4.py 'J??CAAobN`?'             # the probing test on the graph of Example 7
-python3 interval_construct.py 1 1000    # Theorem 11 on 1000 random models, seed 1
+python3 interval_construct.py 1 1000    # Theorem 12 on 1000 random models, seed 1
 python3 sweep_caps.py 1 10 500          # caps of the sweep on 500 random yes-instances
 ```
 

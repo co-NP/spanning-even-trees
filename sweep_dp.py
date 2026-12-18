@@ -7,7 +7,7 @@ white (degree >= 2) vertices with the largest right endpoint, and unsat is a fro
 Part of the code for the paper "Spanning even trees in chordal and interval
 graphs" by Shahid Hussain (IBA Karachi), https://github.com/co-NP/spanning-even-trees.
 
-Paper: Section 5.3, Lemma 13 (exact sweep) and the (k,u)-restricted program.
+Paper: Section 5.3, Lemma 14 (exact sweep) and the (k,u)-restricted program.
 
 Usage: python3 sweep_dp.py NMAX TRIALS   (random check against the exact solver)
 """
@@ -28,7 +28,7 @@ def better(a, b, r):
 
 
 def solve(I, stats=None, K=None, U=None):
-    """Sweep of Lemma 13 over the model I; K, U cap components and unsatisfied whites."""
+    """Sweep of Lemma 14 over the model I; K, U cap components and unsatisfied whites."""
     order = sorted(I, key=lambda v: I[v][0])
     r = {v: I[v][1] for v in I}
     states = {frozenset()}

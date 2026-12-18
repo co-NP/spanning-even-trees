@@ -1,6 +1,6 @@
 """Count the chordal graphs with minimum degree at least 2 in which no leaf
 clique keeps minimum degree 2 after deleting P, split by 2-connectivity
-(Lemma 23: such graphs have a cut vertex).
+(Lemma 24: such graphs have a cut vertex).
 
 Part of the code for the paper "Spanning even trees in chordal and interval
 graphs" by Shahid Hussain (IBA Karachi), https://github.com/co-NP/spanning-even-trees.
