@@ -70,6 +70,10 @@ Graphs are stored in graph6 format, interval models as Python dictionaries `vert
 - `stuck*_N.txt`, `ann*.txt`: interval graphs left over by the deletion rules of Section 8.1.
 - `rand*`, `rint*`, `sadv_*`, `sbig_*`, `sexh10.txt`, `spine2_*`, `interval_11.txt`: logs of the random and exhaustive runs reported in the paper.
 
+## License
+
+The code and data are released under the MIT License; see `LICENSE`.
+
 ## Contact
 
 Shahid Hussain, IBA Karachi, shahidhussain@iba.edu.pk
