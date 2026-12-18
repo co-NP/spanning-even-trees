@@ -21,6 +21,10 @@ the admissible coloring, S smaller), so a wrong move would be caught.
   PF(i): path flip, generalizes P: an edge a a' (a white, degree 2, j(a a') > i) whose side
          containing a is a bare path ending in a leaf z of T; T - a a' + z b with b black,
          j(zb) <= i, and the colors on the path swapped.
+  PO(i): pull-out: t white and y black active in different components; u a white vertex
+         of degree 2 on the T-path t..y with index > i, adjacent in G to a white v with
+         idx(v) < idx(u).  T - pu - uq + ty + uv (p, q the path neighbors of u), with u
+         recolored black: u becomes a leaf on v.
   Z2(i): center swap at a black active x that need not be a leaf: as Z, and every other
          T-neighbor u_s of x (degree >= 3) is replaced by a black active b_s on its side.
 
@@ -228,7 +232,31 @@ def Z2(T, G, order, I, idx, i):
     return None
 
 
-MOVES = {"F1": F1, "W": W, "B": B, "P": P, "Z": Z, "PF": PF, "Z2": Z2}
+def PO(T, G, order, I, idx, i):
+    """Pull-out: t white and y black active in different components, u a white vertex of
+    degree 2 on the T-path t..y with idx(u) > i, adjacent in G to a white v with
+    idx(v) < idx(u).  T - pu - uq + ty + uv, with u black (a leaf on v)."""
+    H = nx.Graph([tuple(e) for e in T])
+    col = coloring(T)
+    cid = {v: k for k, c in enumerate(comps(T, order, i)) for v in c}
+    A = active(order, I, i)
+    for t in A:
+        for y in A:
+            if col[t] != "W" or col[y] != "B" or cid[t] == cid[y]:
+                continue
+            P = nx.shortest_path(H, t, y)
+            for k in range(1, len(P) - 1):
+                u = P[k]
+                if col[u] != "W" or H.degree(u) != 2 or idx[u] <= i:
+                    continue
+                for v in G[u]:
+                    if col[v] == "W" and idx[v] < idx[u]:
+                        rem = {frozenset((P[k - 1], u)), frozenset((u, P[k + 1]))}
+                        return (T - rem) | {frozenset((t, y)), frozenset((u, v))}
+    return None
+
+
+MOVES = {"F1": F1, "W": W, "B": B, "P": P, "Z": Z, "PF": PF, "Z2": Z2, "PO": PO}
 
 
 def improve(T, G, order, I, idx):

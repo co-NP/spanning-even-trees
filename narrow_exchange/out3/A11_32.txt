@@ -1,0 +1,11 @@
+model 1 trees 3044 {'trees': 3044}
+model 2 trees 3628 {'trees': 6672}
+model 3 trees 2798 {'trees': 9470}
+model 4 trees 876 {'trees': 10346}
+model 5 trees 1251798 {'trees': 1262144}
+model 6 trees 94235 {'trees': 1356379}
+model 7 trees 3 {'trees': 1356382}
+model 8 trees 850658 {'trees': 2207040}
+model 9 trees 961 {'trees': 2208001}
+model 10 trees 41376 {'trees': 2249377}
+models 10 {'trees': 2249377}

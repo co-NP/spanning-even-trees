@@ -1,0 +1,1 @@
+8 {'trees': 28625, 'move at i-1 or i': 28478, 'no move at i-1, i; white active at i: False': 147, '  ... move at i+1: True': 147}
