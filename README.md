@@ -44,6 +44,7 @@ Every script starts with a docstring that names the part of the paper it support
 | Section 5.1, forced-edge test, Conjecture 3 | `interval_scan.py`, `interval_variants.py`, `forced_edges.py`, `random_interval.py` |
 | Section 5.2, Lemma 11 and Theorem 12 | `interval_construct.py` |
 | Section 5.3, exact sweep, Conjecture 4, Lemma 14, Proposition 15, Lemma 16 | `sweep_dp.py`, `sweep_exh.py`, `sweep_caps.py`, `sweep_big.py`, `sweep_adv.py`, `tie_test.py`, `potential.py` |
+| Section 5.3, exchange moves for Conjecture 4 (note `narrow_exchange.tex`) | `narrow_exchange/` (see `narrow_exchange/README.md`) |
 | Section 7, growth argument | `chordal_growth/` (see `chordal_growth/README.md`) |
 | Section 8.1, toward Conjecture 3 | `catalog.py`, `catalog2.py`, `reductions.py`, `removable.py`, `twin_red.py`, `annotated*.py`, `ann_reduce.py`, `realize.py`, `rado_local.py`, `witness_props*.py`, `lobster_test.py`, `spine_*.py`, `sweep_tree.py` |
 | Section 8.2, toward Conjecture 4 | `local_min.py`, `local_min_k.py`, `star_case.py`, `greedy_harness.py`, `greedy_try.py`, `fixed_col.py`, `lex_col.py` |
