@@ -1,0 +1,23 @@
+model 1 {}
+model 2 {'S-min trees with 3 unsat': 1304, '  |U3|=3, x = v_i unsat True, one component True': 1304}
+model 3 {'S-min trees with 3 unsat': 1372, '  |U3|=3, x = v_i unsat True, one component True': 1372}
+model 4 {'S-min trees with 3 unsat': 1372, '  |U3|=3, x = v_i unsat True, one component True': 1372}
+model 5 {'S-min trees with 3 unsat': 4176, '  |U3|=3, x = v_i unsat True, one component True': 4176}
+model 6 {'S-min trees with 3 unsat': 4176, '  |U3|=3, x = v_i unsat True, one component True': 4176}
+model 7 {'S-min trees with 3 unsat': 4176, '  |U3|=3, x = v_i unsat True, one component True': 4176}
+model 8 {'S-min trees with 3 unsat': 4190, '  |U3|=3, x = v_i unsat True, one component True': 4190}
+model 9 {'S-min trees with 3 unsat': 4190, '  |U3|=3, x = v_i unsat True, one component True': 4190}
+model 10 {'S-min trees with 3 unsat': 4382, '  |U3|=3, x = v_i unsat True, one component True': 4382}
+model 11 {'S-min trees with 3 unsat': 4382, '  |U3|=3, x = v_i unsat True, one component True': 4382}
+model 12 {'S-min trees with 3 unsat': 4382, '  |U3|=3, x = v_i unsat True, one component True': 4382}
+model 13 {'S-min trees with 3 unsat': 4463, '  |U3|=3, x = v_i unsat True, one component True': 4463}
+model 14 {'S-min trees with 3 unsat': 4505, '  |U3|=3, x = v_i unsat True, one component True': 4505}
+model 15 {'S-min trees with 3 unsat': 4505, '  |U3|=3, x = v_i unsat True, one component True': 4505}
+model 16 {'S-min trees with 3 unsat': 4505, '  |U3|=3, x = v_i unsat True, one component True': 4505}
+model 17 {'S-min trees with 3 unsat': 4505, '  |U3|=3, x = v_i unsat True, one component True': 4505}
+model 18 {'S-min trees with 3 unsat': 4649, '  |U3|=3, x = v_i unsat True, one component True': 4649}
+model 19 {'S-min trees with 3 unsat': 4649, '  |U3|=3, x = v_i unsat True, one component True': 4649}
+model 20 {'S-min trees with 3 unsat': 4937, '  |U3|=3, x = v_i unsat True, one component True': 4937}
+model 21 {'S-min trees with 3 unsat': 5171, '  |U3|=3, x = v_i unsat True, one component True': 5171}
+model 22 {'S-min trees with 3 unsat': 5171, '  |U3|=3, x = v_i unsat True, one component True': 5171}
+model 23 {'S-min trees with 3 unsat': 6127, '  |U3|=3, x = v_i unsat True, one component True': 6127}

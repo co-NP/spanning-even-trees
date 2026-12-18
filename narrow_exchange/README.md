@@ -14,6 +14,9 @@ Run everything from this folder; the scripts import modules from the parent fold
 | `trace_steps.py`, `trace_black.py`, `black_features.py`, `black_b1.py` | the same questions on random models, and the structure of the black case |
 | `rand_A.py` | statements (A) and (B) on random models with more vertices |
 | `rand_complete.py` | completeness of the moves on random models with more vertices |
+| `b_explore.py`, `dmoves.py` | statement (B): S-minimal trees with 3 unsatisfied white vertices, and the recoloring move (DW) that keeps S and lowers D |
+| `b_proof_check.py` | runs the proof of Theorem (B) of the note, with its choice of w, t, w', on every case |
+| `b_random.py` | the same on random models |
 | `rand_models.py` | the same checks on random interval models, many models per graph |
 | `explore1.py`, `explore2.py`, `show.py`, `residue_check.py` | exploration: smallest improving exchanges, printing a tree and its improvements, re-testing stored residue |
 
@@ -28,3 +31,4 @@ Results (one interval model per graph, from a clique path):
 - First step i with 3 components (`steps_check.py`, `out3/steps8_*.txt`): for all trees with n <= 8, a move applies at step i or i-1 when v_i is white (proved in the note), and at step i-1, i or i+1 in general.
 - Beyond n = 8 the moves are not complete: the note gives an 11-vertex tree that needs the pull-out, and 9 random models with 10 vertices give 4 trees with no move (`out3/complete10_26.txt`); none of these trees minimizes S.
 - (A) and (B) hold on random models with 9, 10 and 11 vertices (360, 128 and 20 models; `out3/A*.txt`).
+- (B): in every S-minimal tree checked (all graphs with n <= 8, random models with 9 and 10 vertices; `out4/`), the three unsatisfied white vertices at the first step with three of them lie in one component, and then the recoloring move lowers D (proved in the note). So (B) reduces to this statement about S-minimal trees.
